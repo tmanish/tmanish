@@ -94,23 +94,69 @@ The interface uses agent lanes, live status, plain-language logs, and dense oper
 <tr>
 <td width="60%">
 <h5>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/products/swiftedit-icon-dark.png">
-  <img src="./assets/products/swiftedit-icon.png" alt="" width="65" height="70">
-</picture><br>
-<a href="https://github.com/tmanish/swift-edit-releases">SwiftEdit</a>
+<img src="./assets/products/omnicode-icon.png" alt="" width="65" height="70"><br>
+<a href="https://github.com/tmanish/omnicode-mac-releases">Omnicode</a>
 </h5>
-<p>A native editor for text, code, and Markdown. Edit files directly and preview Markdown alongside your writing.</p>
+<p>A native coding workspace for building software with any cloud or local AI model you choose, with no account or subscription.</p>
 <ul>
-  <li>Navigate Markdown by heading and export it as a PDF.</li>
-  <li>Get syntax highlighting for code and search across an entire folder.</li>
-  <li>Preserve file encoding and line endings, and recover unsaved edits after a crash.</li>
+  <li>Connect OpenRouter or direct API keys, or run offline with Localist, Ollama, or LM Studio—pair models by mode or compare them side by side in the Arena.</li>
+  <li>Review and stage Git hunks, generate offline diagrams and specs, preview local dev servers, and fix build or test failures in one click.</li>
+  <li>Keep the rest of your Mac protected with a project-scoped Seatbelt command sandbox, explicit approval modes, and per-file undo snapshots.</li>
 </ul>
-<p><a href="https://github.com/tmanish/swift-edit-releases/releases/latest">Download</a> · <a href="https://github.com/tmanish/swift-edit-releases/blob/main/HELP.md">User guide</a></p>
+<p><a href="https://github.com/tmanish/omnicode-mac-releases/releases/latest">Download</a> · <a href="https://github.com/tmanish/omnicode-mac-releases/blob/main/HELP.md">User guide</a></p>
 </td>
 <td width="40%">
-<a href="./assets/products/swiftedit-screenshot.png">
-  <img src="./assets/products/swiftedit-screenshot.png" alt="SwiftEdit split view with Markdown source beside the formatted preview" width="100%">
+<a href="https://github.com/tmanish/omnicode-mac-releases/blob/main/assets/omnicode-workspace-dark.png">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tmanish/omnicode-mac-releases/main/assets/omnicode-home-light.png">
+  <img src="https://raw.githubusercontent.com/tmanish/omnicode-mac-releases/main/assets/omnicode-workspace-dark.png" alt="Omnicode workspace showing project sessions, an agent coding turn, and the unified code, Git, diagnostics, and artifacts inspector" width="100%">
+</picture>
+</a>
+</td>
+</tr>
+<tr>
+<td width="60%">
+<h5>
+<img src="./assets/products/localist-icon.png" alt="" width="65" height="70"><br>
+<a href="https://github.com/tmanish/localist-releases">Localist</a>
+</h5>
+<p>Run AI models on your Mac and share them across your apps, with no account or subscription.</p>
+<ul>
+  <li>Ask questions from the menu bar or chat with images, PDFs, Word files, and text documents.</li>
+  <li>Connect coding apps for local chat, edits, and code completion.</li>
+  <li>Wake models on demand and free their memory when idle or when other apps need it.</li>
+</ul>
+<p><a href="https://github.com/tmanish/localist-releases/releases/latest">Download</a> · <a href="https://github.com/tmanish/localist-releases/blob/main/HELP.md">User guide</a></p>
+</td>
+<td width="40%">
+<a href="https://github.com/tmanish/localist-releases/blob/main/assets/localist-cockpit.png">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tmanish/localist-releases/main/assets/localist-cockpit-dark.png">
+  <img src="https://raw.githubusercontent.com/tmanish/localist-releases/main/assets/localist-cockpit.png" alt="Localist Cockpit showing model memory, speed, heat, connected apps, and automatic actions" width="100%">
+</picture>
+</a>
+</td>
+</tr>
+<tr>
+<td width="60%">
+<h5>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/products/baseiso-icon-dark.png">
+  <img src="./assets/products/baseiso-icon.png" alt="" width="65" height="70">
+</picture><br>
+<a href="https://github.com/tmanish/base-iso-releases">BaseISO</a>
+</h5>
+<p>A free RAW and JPEG photo editor with adjustable presets, smart masks, and on-device AI noise reduction.</p>
+<ul>
+  <li>Start with 38 adjustable looks across seven collections.</li>
+  <li>Develop RAW photos with curves and color grading, then apply edits across a shoot.</li>
+  <li>Edit straight from your folders and drives, with no import or account required.</li>
+</ul>
+<p><a href="https://github.com/tmanish/base-iso-releases/releases/latest">Download</a> · <a href="https://github.com/tmanish/base-iso-releases#editing">Editing features</a></p>
+</td>
+<td width="40%">
+<a href="https://github.com/tmanish/base-iso-releases/blob/main/assets/baseiso-screenshot.png">
+  <img src="https://raw.githubusercontent.com/tmanish/base-iso-releases/main/assets/baseiso-screenshot.png" alt="BaseISO editing workspace with presets, RAW controls, and a photo preview" width="100%">
 </a>
 </td>
 </tr>
@@ -141,45 +187,22 @@ The interface uses agent lanes, live status, plain-language logs, and dense oper
 <td width="60%">
 <h5>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/products/baseiso-icon-dark.png">
-  <img src="./assets/products/baseiso-icon.png" alt="" width="65" height="70">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/products/swiftedit-icon-dark.png">
+  <img src="./assets/products/swiftedit-icon.png" alt="" width="65" height="70">
 </picture><br>
-<a href="https://github.com/tmanish/base-iso-releases">BaseISO</a>
+<a href="https://github.com/tmanish/swift-edit-releases">SwiftEdit</a>
 </h5>
-<p>A free RAW and JPEG photo editor with adjustable presets, smart masks, and on-device AI noise reduction.</p>
+<p>A native editor for text, code, and Markdown. Edit files directly and preview Markdown alongside your writing.</p>
 <ul>
-  <li>Start with 38 adjustable looks across seven collections.</li>
-  <li>Develop RAW photos with curves and color grading, then apply edits across a shoot.</li>
-  <li>Edit straight from your folders and drives, with no import or account required.</li>
+  <li>Navigate Markdown by heading and export it as a PDF.</li>
+  <li>Get syntax highlighting for code and search across an entire folder.</li>
+  <li>Preserve file encoding and line endings, and recover unsaved edits after a crash.</li>
 </ul>
-<p><a href="https://github.com/tmanish/base-iso-releases/releases/latest">Download</a> · <a href="https://github.com/tmanish/base-iso-releases#editing">Editing features</a></p>
+<p><a href="https://github.com/tmanish/swift-edit-releases/releases/latest">Download</a> · <a href="https://github.com/tmanish/swift-edit-releases/blob/main/HELP.md">User guide</a></p>
 </td>
 <td width="40%">
-<a href="https://github.com/tmanish/base-iso-releases/blob/main/assets/baseiso-screenshot.png">
-  <img src="https://raw.githubusercontent.com/tmanish/base-iso-releases/main/assets/baseiso-screenshot.png" alt="BaseISO editing workspace with presets, RAW controls, and a photo preview" width="100%">
-</a>
-</td>
-</tr>
-<tr>
-<td width="60%">
-<h5>
-<img src="./assets/products/localist-icon.png" alt="" width="65" height="70"><br>
-<a href="https://github.com/tmanish/localist-releases">Localist</a>
-</h5>
-<p>Run AI models on your Mac and share them across your apps, with no account or subscription.</p>
-<ul>
-  <li>Ask questions from the menu bar or chat with images, PDFs, Word files, and text documents.</li>
-  <li>Connect coding apps for local chat, edits, and code completion.</li>
-  <li>Wake models on demand and free their memory when idle or when other apps need it.</li>
-</ul>
-<p><a href="https://github.com/tmanish/localist-releases/releases/latest">Download</a> · <a href="https://github.com/tmanish/localist-releases/blob/main/HELP.md">User guide</a></p>
-</td>
-<td width="40%">
-<a href="https://github.com/tmanish/localist-releases/blob/main/assets/localist-cockpit.png">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tmanish/localist-releases/main/assets/localist-cockpit-dark.png">
-  <img src="https://raw.githubusercontent.com/tmanish/localist-releases/main/assets/localist-cockpit.png" alt="Localist Cockpit showing model memory, speed, heat, connected apps, and automatic actions" width="100%">
-</picture>
+<a href="./assets/products/swiftedit-screenshot.png">
+  <img src="./assets/products/swiftedit-screenshot.png" alt="SwiftEdit split view with Markdown source beside the formatted preview" width="100%">
 </a>
 </td>
 </tr>
@@ -211,7 +234,6 @@ The interface uses agent lanes, live status, plain-language logs, and dense oper
 
 #### Coming soon · MacOS
 
-- **Omnicode**
 - **Himalaya2**
 
 ---
