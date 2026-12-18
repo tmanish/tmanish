@@ -234,6 +234,7 @@ The interface uses agent lanes, live status, plain-language logs, and dense oper
 
 #### Coming soon · MacOS
 
+- **Cinetone**
 - **Himalaya2**
 
 ---
