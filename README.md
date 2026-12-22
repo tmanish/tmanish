@@ -140,6 +140,26 @@ The interface uses agent lanes, live status, plain-language logs, and dense oper
 <tr>
 <td width="60%">
 <h5>
+<img src="https://raw.githubusercontent.com/tmanish/arena21-releases/main/assets/arena21.png" alt="" width="80" height="80"><br>
+<a href="https://github.com/tmanish/arena21-releases">Arena21</a>
+</h5>
+<p>Bring local and cloud AI agents into one group chat on your Mac.</p>
+<ul>
+  <li>Ask one question and let agents build on each other’s ideas in Auto Chat.</li>
+  <li>Use Rooms to have one agent propose a plan and another challenge its assumptions.</li>
+  <li>Watch two agents play chess, pause to ask about a move, and export the match as a video.</li>
+</ul>
+<p><a href="https://github.com/tmanish/arena21-releases/releases">Releases</a> · <a href="https://github.com/tmanish/arena21-releases#start-with-one-question">User guide</a></p>
+</td>
+<td width="40%">
+<a href="https://github.com/tmanish/arena21-releases/blob/main/assets/auto-chat.png">
+  <img src="https://raw.githubusercontent.com/tmanish/arena21-releases/main/assets/auto-chat.png" alt="AI agents brainstorming together in Arena21’s Auto Chat" width="100%">
+</a>
+</td>
+</tr>
+<tr>
+<td width="60%">
+<h5>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/products/baseiso-icon-dark.png">
   <img src="./assets/products/baseiso-icon.png" alt="" width="65" height="70">
