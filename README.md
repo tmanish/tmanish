@@ -268,16 +268,14 @@ Public work across product design, AI tooling, interaction models, and software 
 - 🧩 **[Raven Suite](https://github.com/tmanish/raven-suite)**: six single-file browser apps that work as a lightweight Office and Figma alternative: word processor, PDF editor, spreadsheet, slides, email builder, and vector design tool. Client-side only, nothing leaves your device.
 - 🧩 **[Raven Scope](https://github.com/tmanish/raven-scope)**: turns the WiFi you already have into live motion, presence, and through-wall radar. Zero extra hardware, zero dependencies beyond Python's standard library.
 - 🧩 **[Merlin Touchless Interface](https://github.com/tmanish/merlin-touchless-interface)**: control a screen with your eyes and a pinch. No mouse, no touch, no special hardware beyond a webcam.
+- 🧩 **[sapienize](https://github.com/tmanish/sapienize)**: detects LLM-generated content and scores how machine-written a draft reads. Then it restores the human voice, yours or someone else's, in the same place.
 
 #### 🛠️ Claude Skills
 
-Reusable Claude skills built from real workflows. This is where I am exploring how prompts become repeatable, inspectable, tool-like systems.
-
-*(I no longer maintain or support Claude-specific tools and skills. These examples remain available for reference.)*
+Reusable Claude skills built from real workflows. This is where I explored how prompts become repeatable, inspectable, tool-like systems. *(I no longer maintain or support Claude-specific tools and skills. These examples remain available for reference.)*
 
 - 🧩 **[prompt-to-loop](https://github.com/tmanish/prompt-to-loop)**: converts any build prompt into a structured agentic loop with elicitation, verification, and stop conditions. Explainer primer: [Loop Engineering Lab](https://tmanish.github.io/prompt-to-loop/).
 - 🧩 **[dispute-charge](https://github.com/tmanish/dispute-charge)**: writes the letters and messages that actually get a wrong charge, bill, fee, or denied refund reversed. Turns a vague grievance into a specific, well-argued case and gets your money back.
 - 🧩 **[explain-this-doc](https://github.com/tmanish/explain-this-doc)**: a personal translator for bureaucracy. Hand it the paperwork and it tells you what matters, what it actually means, and which parts to read carefully.
-- 🧩 **[sapienize](https://github.com/tmanish/sapienize)**: detects LLM-generated content and scores how machine-written a draft reads. Then it restores the human voice, yours or someone else's, in the same place.
 
 Full set pinned below and on the **Repositories** tab 👇
