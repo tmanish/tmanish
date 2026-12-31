@@ -276,10 +276,8 @@ Public work across product design, AI tooling, interaction models, and software 
 
 Reusable Claude skills built from real workflows. This is where I explored how prompts become repeatable, inspectable, tool-like systems. *(I no longer maintain or support Claude-specific tools and skills. These examples remain available for reference.)*
 
-- 🚫 [**block-claude**](https://github.com/tmanish/block-claude): a standalone privacy script for macOS, Windows, and Linux that blocks the hostname Anthropic uses for Sift’s behind-the-scenes device fingerprinting in Claude. It runs independently of Claude Skills. [Download the latest release](https://github.com/tmanish/block-claude/releases/latest).
+- 🚫 [**block-claude**](https://github.com/tmanish/block-claude): a standalone privacy script for macOS, Windows, and Linux that blocks the hostname Anthropic uses for Sift’s behind-the-scenes device fingerprinting in Claude. It runs independently of Claude Skills. [Download the latest release](https://github.com/tmanish/block-claude/releases/latest). *Updated Dec 31, 2026*
 - 🧩 **[prompt-to-loop](https://github.com/tmanish/prompt-to-loop)**: converts any build prompt into a structured agentic loop with elicitation, verification, and stop conditions. Explainer primer: [Loop Engineering Lab](https://tmanish.github.io/prompt-to-loop/).
 - 🧩 **[dispute-charge](https://github.com/tmanish/dispute-charge)**: writes the letters and messages that actually get a wrong charge, bill, fee, or denied refund reversed. Turns a vague grievance into a specific, well-argued case and gets your money back.
 
 Full set pinned below and on the **Repositories** tab 👇
-
-*Updated Dec 31, 2026*
